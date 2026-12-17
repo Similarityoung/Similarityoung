@@ -17,11 +17,9 @@ Backend-focused student developer building with Go and exploring agent systems.
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown         2 hrs 6 mins          ████████░░░░░░░░░░░░░░░░░   33.70 %
-Go               1 hr 48 mins          ███████░░░░░░░░░░░░░░░░░░   28.88 %
-Python           1 hr 27 mins          ██████░░░░░░░░░░░░░░░░░░░   23.39 %
-Other            51 mins               ███░░░░░░░░░░░░░░░░░░░░░░   13.64 %
-Text             1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 %
+Go               29 mins               █████████████████████░░░░   82.81 %
+Other            5 mins                ████░░░░░░░░░░░░░░░░░░░░░   14.40 %
+Python           0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 %
 ```
 
 <!--END_SECTION:waka-->
