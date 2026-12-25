@@ -25,9 +25,9 @@ Backend-focused student developer building with Go and exploring agent systems.
 ## Recent Merged PRs
 
 <!--START_SECTION:merged_prs-->
+- ✨ [Similarityoung/SimWeb#12](https://github.com/Similarityoung/SimWeb/pull/12) - feat(notes): normalize taxonomy, add dynamic cross-filtering, and polish directory UX
+- ♻️ [Similarityoung/SimWeb#11](https://github.com/Similarityoung/SimWeb/pull/11) - refactor(frontend): decouple root layout runtime, fix card a11y, and polish reading UX
 - 🤖 [Similarityoung/SimWeb#10](https://github.com/Similarityoung/SimWeb/pull/10) - ci: automate writing sync pull requests
-- 🐛 [Similarityoung/SimWeb#9](https://github.com/Similarityoung/SimWeb/pull/9) - fix: resolve accessibility audit findings
-- 🐛 [apache/dubbo-go-pixiu#1072](https://github.com/apache/dubbo-go-pixiu/pull/1072) - fix(router): enforce headers for path route candidates
 <!--END_SECTION:merged_prs-->
 
 ## Contributions
