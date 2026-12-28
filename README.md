@@ -25,9 +25,9 @@ Backend-focused student developer building with Go and exploring agent systems.
 ## Recent Merged PRs
 
 <!--START_SECTION:merged_prs-->
+- 📝 [Similarityoung/SimWeb#25](https://github.com/Similarityoung/SimWeb/pull/25) - docs: clean up stale docs and rename AI_ANSWER_ENABLED gate
 - 🔧 [Similarityoung/SimWeb#22](https://github.com/Similarityoung/SimWeb/pull/22) - Fix long ASCII Pagefind prefix fallbacks
 - ✨ [Similarityoung/SimWeb#20](https://github.com/Similarityoung/SimWeb/pull/20) - feat: add AI Gateway request limits and telemetry
-- 🔧 [Similarityoung/SimWeb#19](https://github.com/Similarityoung/SimWeb/pull/19) - Fix Notes filters, history, pagination focus and article accessibility
 <!--END_SECTION:merged_prs-->
 
 ## Contributions
