@@ -25,9 +25,9 @@ Backend-focused student developer building with Go and exploring agent systems.
 ## Recent Merged PRs
 
 <!--START_SECTION:merged_prs-->
+- 📝 [Similarityoung/SimWeb#31](https://github.com/Similarityoung/SimWeb/pull/31) - Docs(skills): add SimWeb Arch/Ops SOPs and sync bug-to-gate
 - 📝 [Similarityoung/SimWeb#30](https://github.com/Similarityoung/SimWeb/pull/30) - Docs(ui): sync and prune UI rules, frontend docs, and skills
 - 🐛 [Similarityoung/SimWeb#28](https://github.com/Similarityoung/SimWeb/pull/28) - Fix(ai): match Topic card language to Accept-Language
-- 🔧 [Similarityoung/SimWeb#27](https://github.com/Similarityoung/SimWeb/pull/27) - Improvement(ci): cache Chromium, dedup scroll-fade, and cover core E2E
 <!--END_SECTION:merged_prs-->
 
 ## Contributions
